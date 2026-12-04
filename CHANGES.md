@@ -41,5 +41,7 @@
   module, `docs/`, the README, the change log and the license, not the
   tests), `publishConfig.access` public. No `package-lock.json` is
   committed. `.prettierrc` added (no semicolons, single quotes).
+* The repository has an `.nvmrc` that selects Node.js 24, the default
+  for Seneca repositories. CI still tests on Node.js 24 and 26.
 
 Earlier versions have no change log; see the git history.
