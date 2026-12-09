@@ -41,22 +41,22 @@ repository on Node.js 24:
 code: pv001000
 The test folder should be a child of the project folder.
 	=> No package.json could be loaded from /home/user/seneca-plugin-validator/docs/examples/fixtures/no-package-json: Cannot find module '/home/user/seneca-plugin-validator/docs/examples/fixtures/no-package-json/package.json'
-	=> See https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md#pv001000
+	=> See https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md#pv001000
 
 code: pv001010
 Use https://prettier.io for consistent code formatting. There should be a `prettier` script in package.json.
 	=> The package.json in /home/user/seneca-plugin-validator/docs/examples/fixtures/no-prettier-script has the scripts test but no `prettier` script.
-	=> See https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md#pv001010
+	=> See https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md#pv001010
 
 code: pv002000
 The node.js module implementing a Seneca plugin should be a function.
 	=> The plugin is object.
-	=> See https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md#pv002000
+	=> See https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md#pv002000
 
 code: pv002010
 The plugin definition function should accept a single options argument, and use `this` as the Seneca instance.
 	=> The function legacy declares 2 parameters. Seneca rejects the legacy (options, callback) signature with the error code unsupported_legacy_plugin.
-	=> See https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md#pv002010
+	=> See https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md#pv002010
 ```
 
 The folder named in the pv001000 and pv001010 details is the project

@@ -5,7 +5,7 @@ const Path = require('node:path')
 
 // Every check is documented, by key, on this page.
 const CHECKS_URL =
-  'https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md'
+  'https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md'
 
 // Build a validate function for a Seneca plugin.
 //

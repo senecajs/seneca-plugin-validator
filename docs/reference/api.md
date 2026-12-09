@@ -86,7 +86,7 @@ For example:
 ```
 The node.js module implementing a Seneca plugin should be a function.
 	=> The plugin is object.
-	=> See https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md#pv002000
+	=> See https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md#pv002000
 ```
 
 Test runners print `message`, so a failing validation test shows the
