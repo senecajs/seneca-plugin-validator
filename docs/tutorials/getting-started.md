@@ -197,7 +197,7 @@ Run `npm test` again. The validation test now fails with
 ```
 The node.js module implementing a Seneca plugin should be a function.
 	=> The plugin is object.
-	=> See https://github.com/senecajs/seneca-plugin-validator/blob/master/docs/reference/checks.md#pv002000
+	=> See https://github.com/senecajs/seneca-plugin-validator/blob/main/docs/reference/checks.md#pv002000
 ```
 
 (The second test fails too, because `seneca.use({ shop })` is not a
